@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+        <title>ART GALLERY</title>
+        <link rel="stylesheet" href="./art gallery.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <main>
+            <h1 style="text-align: center;  font-family:Arial, Helvetica, sans-serif; font-size: 20px; background-image: url(art.webp); padding: 50px;"><I>MUSE & MASTERPIECE</I></h1>
+            <h2 style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; color:olive ;"><u style="color: rgb(15, 79, 81);">OUR COLLECTIONS</u></h2><br>
+            <ul class="CATEGORY">
+                <li><a class="category" href="profile.html">PROFILE</a></li>
+                <li><a class="category" href="sculptors.html">SCULPTORS</a></li>
+                <li><a class="category" href="eastasianart.html">EAST ASIAN ART</a></li>
+                <li><a class="category" href="indianart.html">THE GREAT INDIAN ART</a></li>
+            </ul>
+            <section class="galleries">
+              <article class="gallery">
+                <div class="gallery_images">
+                    <div class="gallery_images-thumbnail">
+                        <img src="starrynight.jpg" alt="starry night" style="width: 250px; height: 250px;">
+                        <button onclick="window.open('https://en.wikipedia.org/wiki/Vincent_van_Gogh', '_blank')">CLICK HERE TO KNOW MORE</button>
+                    </div>
+                    <div class="gallery_images-more">
+                       <div><img src="vanghoh.jpg" alt="the night"></div> 
+                       <div><img src="vase.jpg" alt="vase"></div>
+                       <div><img src="potrait.jpg" alt="portrait"></div>
+                    </div>
+                </div>
+                <div class="gallery_info">
+                    <p>van gogh</p>
+                    <small> <i class="uis uis-scenery"></i> 1889</small>
+                </div>
+
+               </article>
+               <article class="gallery">
+                <div class="gallery_images">
+                    <div class="gallery_images-thumbnail">
+                        <img src="julies ceasar.jpg" alt="sculpture">
+                        <button onclick="window.open('https://www.metmuseum.org/departments/european-sculpture-and-decorative-arts', '_blank')">CLICK HERE TO KNOW MORE</button>
+                    </div>
+                    <div class="gallery_images-more">
+                       <div><img src="veillady.jpg" alt="the lady in veils"></div> 
+                       <div><img src="eagle.jpg" alt="eagle"></div>
+                       <div><img src="true art.jpg" alt="more sensitive touch art true spotlight"></div>
+                    </div>
+                </div>
+                <div class="gallery_info">
+                    <p>european sculptors</p>
+                    <small> <i class="uis uis-scenery"></i> 16th-18th centuary</small>
+                </div>
+
+               </article>
+               <article class="gallery">
+                <div class="gallery_images">
+                    <div class="gallery_images-thumbnail">
+                        <img src="crane.jpg" alt="crane">
+                        <button onclick="window.open('https://www.metmuseum.org/departments/asian-art', '_blank')">CLICK HERE TO KNOW MORE</button>
+                    </div>
+                    <div class="gallery_images-more">
+                       <div><img src="tiger and dragon.jpg" alt="tiger and dragon"></div> 
+                       <div><img src="tomoko sento.jpg" alt="tomoko sento"></div>
+                       <div><img src="bamboo.jpg" alt="bamboo and the moon"></div>
+                    </div>
+                </div>
+                <div class="gallery_info">
+                    <p>EAST ASIAN ART</p>
+                    <small> <i class="uis uis-scenery"></i> 12th-19th century</small>
+                </div>
+
+               </article>
+               <article class="gallery">
+                <div class="gallery_images">
+                    <div class="gallery_images-thumbnail">
+                        <img src="raja ravi verma.jpg" alt="raja ravi verma">
+                        <button onclick="window.open('https://www.metmuseum.org/art/collection/search?q=indian', '_blank')">CLICK HERE TO KNOW MORE</button>
+                    </div>
+                    <div class="gallery_images-more">
+                       <div><img src="the lady.jpg" alt="the lady with mangoes"></div> 
+                       <div><img src="goddess.jpg" alt="goddess"></div>
+                       <div><img src="krishna.jpg" alt="vasudeva carrying krinshna"></div>
+                    </div>
+                </div>
+                <div class="gallery_info">
+                    <p>THE GREAT INDIAN ART</p>
+                    <small> <i class="uis uis-scenery"></i> 17th-19th century</small>
+                </div>
+
+               </article>
+               
+            </section>
+
+            <!-- Contact section added -->
+            <section id="contactSection" style="margin-top: 2.5rem;">
+                <h2 style="text-align: center; color: #2a2a2a; margin-bottom: 1rem; font-size: 1.75rem;">Contact Me</h2>
+                <form id="contactForm" style="max-width: 650px; margin: 0 auto; display: grid; gap: 1rem;">
+                    <label style="display:block; font-weight:600;">Name<br>
+                        <input type="text" name="name" placeholder="Your full name" required style="width:100%; padding:0.65rem; border:1px solid #b6b6b6; border-radius:0.55rem;">
+                    </label>
+                    <label style="display:block; font-weight:600;">Email<br>
+                        <input type="email" name="email" placeholder="you@example.com" required style="width:100%; padding:0.65rem; border:1px solid #b6b6b6; border-radius:0.55rem;">
+                    </label>
+                    <label style="display:block; font-weight:600;">Message<br>
+                        <textarea name="message" rows="4" placeholder="Write your message here" required style="width:100%; padding:0.65rem; border:1px solid #b6b6b6; border-radius:0.55rem; resize: vertical;"></textarea>
+                    </label>
+                    <button type="submit" style="background:#3a2f6f; color:#fff; border:none; border-radius:0.55rem; padding:0.75rem 1rem; cursor:pointer; font-size:1rem;">Send Message</button>
+                    <div id="contactStatus" aria-live="polite" style="min-height:1.2rem; font-weight:600;"></div>
+                </form>
+            </section>
+        </main>
+    </body>
+    
+<script>
+    
+document.addEventListener('DOMContentLoaded', () => {
+  const form = document.getElementById('contactForm');
+  const status = document.getElementById('contactStatus');
+
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    status.textContent = '';
+    status.style.color = '';
+
+    const name = form.name.value.trim();
+    const email = form.email.value.trim();
+    const message = form.message.value.trim();
+
+    if (name.length < 2) {
+      return showError('Please enter your name (min 2 chars).');
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      return showError('Please enter a valid email address.');
+    }
+    if (message.length < 10) {
+      return showError('Please enter a message (min 10 chars).');
+    }
+
+    // Simulate submit (replace with AJAX/fetch to an API endpoint if needed)
+    showSuccess('Thanks! Your message has been sent.');
+
+    form.reset();
+  });
+
+  function showError(text) {
+    status.textContent = text;
+    status.style.color = '#b44f4f';
+  }
+
+  function showSuccess(text) {
+    status.textContent = text;
+    status.style.color = '#2f8f4e';
+  }
+});
+</script>
+<footer>
+        <p>&copy; 2024 Art Gallery. All rights reserved.</p>
+    </footer>
+        
+
+</html>
